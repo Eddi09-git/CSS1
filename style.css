@@ -1,32 +1,41 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
 #edda { font-size: 15px ;
 
 }
 
 #Network { 
     background-color: rgb(255, 249, 181);
-    width: 225px;
-    font-size: 20px;
+    font-size: 25px;
+   max-width: 300px;
 }
 
 #bilde { margin-left: 165px;  }
 
 .klasse { 
-    margin-left: 165px; 
+    margin-left: 145px; 
+    margin-top: 40px;
     
 }
 
 #google { 
-    font-size: 24px;
+    font-size: 20px;
     color: red;
-    margin-right: 20px;
 }
 
 .lauren { 
-    margin-left: 165px; 
+    margin-left: 150px; 
     margin-top: 50px;
 }
 
 #lauren1 { 
     margin-top: 25px;
-    
+    margin-left: 30px;
    }
+
+.hei {
+     margin-left: 900px;
+
+}
